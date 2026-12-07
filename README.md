@@ -32,4 +32,3 @@ npx --yes http-server . -p 8000 -c-1
 - [개발 지침](AGENTS.md)
 - [이전 README 기록](docs/readme-archive.md)
 - [공통 개발 규칙](https://github.com/byh-playground/bloom-reference)
-

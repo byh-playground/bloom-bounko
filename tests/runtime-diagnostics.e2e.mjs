@@ -195,7 +195,7 @@ try {
   });
   const candidateVersion = await boot(page, server.url);
   evidence.candidate = { ...candidateVersion, sdkCommit: 'c819a0b48fb650ee8222f7d5ea90a63a2b9306d1', sdkSourceCommit: 'bb3f59614c8d4da8188a3ffdc2eff43314fabe5f', sdkVersion: '0.41.3', sdkManifestSha256: 'd9c141ee18be4ce7a33cc8c39bdba75d5cd76e0b8ecdf7c2038386bc75cd9851', vectorLoaderCommit: 'c819a0b48fb650ee8222f7d5ea90a63a2b9306d1', vectorLoaderVersion: '0.41.3', vectorLoaderSha256: 'f53c266c4bff3e79c0a6341b8e1c68525507199a920c7d6a97936ebc84ca6da9', vectorLoaderManifestSha256: 'd9c141ee18be4ce7a33cc8c39bdba75d5cd76e0b8ecdf7c2038386bc75cd9851' };
-  assert.equal(candidateVersion.version, '0.26.1');
+  assert.equal(candidateVersion.version, '0.26.2');
   const vectorAssetFingerprint = await page.evaluate(async () => {
     const canonical = value => {
       if (Array.isArray(value)) return `[${value.map(canonical).join(',')}]`;
@@ -340,7 +340,7 @@ try {
   const mobilePageErrors = [];
   mobilePage.on('pageerror', error => mobilePageErrors.push(error.message));
   const mobileVersion = await boot(mobilePage, server.url);
-  assert.equal(mobileVersion.version, '0.26.1');
+  assert.equal(mobileVersion.version, '0.26.2');
   await startRun(mobilePage);
   await mobilePage.waitForFunction(() => window.__bloomImpulse.getState().tick >= 52);
   await mobilePage.evaluate(() => {

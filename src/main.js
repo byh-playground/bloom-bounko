@@ -38,7 +38,7 @@ const DIAGNOSTICS_SHA256 = 'bd077de55035f4e258d341318108b32613de5153d09aa5f6edca
 const VECTOR_LOADER = 'https://cdn.jsdelivr.net/gh/byh-playground/bloom-gamekit@c819a0b48fb650ee8222f7d5ea90a63a2b9306d1/vector-assets-loader.js';
 const VECTOR_LOADER_SHA256 = 'f53c266c4bff3e79c0a6341b8e1c68525507199a920c7d6a97936ebc84ca6da9';
 const VECTOR_LOADER_MANIFEST_SHA256 = 'd9c141ee18be4ce7a33cc8c39bdba75d5cd76e0b8ecdf7c2038386bc75cd9851';
-const VERSION = '0.26.1', BUILD_ID = '20261103T-pwa-c819a0b';
+const VERSION = '0.26.2', BUILD_ID = 'browser-release-0262';
 const $ = id => document.getElementById(id);
 document.querySelectorAll('[data-game-version]').forEach(el=>el.textContent='v'+VERSION);
 const loadtext = $('loadtext');translateDocument();document.title=tr('app.title');$('languageSelect').value=language();$('languageSelect').disabled=true;
